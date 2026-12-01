@@ -176,10 +176,10 @@ nav.main a:hover { color: var(--fg); }
 .row-b { display: flex; gap: 20px; margin-top: 20px; }
 .row-b .tile:nth-child(1) { flex: 1.3333 1 0; min-width: 0; aspect-ratio: 4 / 3; }
 .row-b .tile:nth-child(2) { flex: 1 1 0; min-width: 0; aspect-ratio: 1 / 1; }
-.vids { display: flex; gap: 20px; align-items: flex-start; }
+.vids { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; align-items: flex-start; }
 .vids .tile { min-width: 0; }
-.vids .tile.p { flex: 0.5625 1 0; aspect-ratio: 9 / 16; }
-.vids .tile.l { flex: 1.7778 1 0; aspect-ratio: 16 / 9; }
+.vids .tile.p { flex: 0 0 calc((100% - 40px) / 3); aspect-ratio: 9 / 16; }
+.vids .tile.l { flex: 0 0 100%; max-width: 760px; aspect-ratio: 16 / 9; }
 .play { position: absolute; top: 14px; right: 14px; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: #0a0907; font-size: .9rem; padding-left: 3px; }
 
 dialog.lb { border: 0; padding: 0; background: transparent; color: #fff; max-width: 100vw; max-height: 100vh; width: 100vw; height: 100vh; }
@@ -277,8 +277,8 @@ footer { border-top: 1px solid var(--line); padding-block: 36px 44px; color: var
   .row-a { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .row-b { gap: 12px; margin-top: 12px; }
   .vids { flex-wrap: wrap; gap: 12px; }
-  .vids .tile.p { flex: 1 1 calc(50% - 6px); }
-  .vids .tile.l { flex: 1 1 100%; }
+  .vids .tile.p { flex: 0 0 calc(50% - 6px); }
+  .vids .tile.l { flex: 0 0 100%; max-width: none; }
   .stage { max-height: 520px; }
   .timeline { position: static; }
   .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
@@ -399,6 +399,7 @@ footer { border-top: 1px solid var(--line); padding-block: 36px 44px; color: var
       <div class="vids">
         <button type="button" class="tile p" data-lb="video" data-src="assets/video/pods.mp4" data-poster="assets/video/pods.jpg" data-title="Wireless Pods"><video muted loop playsinline preload="none" poster="assets/video/pods.jpg" data-src="assets/video/pods.mp4"></video><span class="play" aria-hidden="true">▶</span><span class="cap"><h3>Wireless Pods</h3><span class="mono" data-i18n="tag_anim">Animação 3D</span></span></button>
         <button type="button" class="tile p" data-lb="video" data-src="assets/video/despertador.mp4" data-poster="assets/video/despertador.jpg" data-title="Despertador retrô"><video muted loop playsinline preload="none" poster="assets/video/despertador.jpg" data-src="assets/video/despertador.mp4"></video><span class="play" aria-hidden="true">▶</span><span class="cap"><h3 data-i18n="p_clock">Despertador retrô</h3><span class="mono" data-i18n="tag_anim">Animação 3D</span></span></button>
+        <button type="button" class="tile p" data-lb="video" data-src="assets/video/inuka.mp4" data-poster="assets/video/inuka.jpg" data-title="Shampoo INUKA Mohlolo"><video muted loop playsinline preload="none" poster="assets/video/inuka.jpg" data-src="assets/video/inuka.mp4"></video><span class="play" aria-hidden="true">▶</span><span class="cap"><h3>Shampoo INUKA Mohlolo</h3><span class="mono" data-i18n="tag_anim">Animação 3D</span></span></button>
         <button type="button" class="tile l" data-lb="video" data-src="assets/video/cafe.mp4" data-poster="assets/video/cafe.jpg" data-title="Xícara de café"><video muted loop playsinline preload="none" poster="assets/video/cafe.jpg" data-src="assets/video/cafe.mp4"></video><span class="play" aria-hidden="true">▶</span><span class="cap"><h3 data-i18n="p_cup">Xícara de café</h3><span class="mono" data-i18n="tag_anim">Animação 3D</span></span></button>
       </div>
       <div class="more" style="margin-top:48px"><a class="btn primary" href="https://wa.me/message/LV6USRHNDUMLP1" target="_blank" rel="noopener" data-i18n-html="a_cta">Quero um vídeo assim <span class="arr">↗</span></a></div>
