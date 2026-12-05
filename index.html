@@ -178,7 +178,7 @@ nav.main a:hover { color: var(--fg); }
 .row-b .tile:nth-child(2) { flex: 1 1 0; min-width: 0; aspect-ratio: 1 / 1; }
 .vids { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; align-items: flex-start; }
 .vids .tile { min-width: 0; }
-.vids .tile.p { flex: 0 0 calc((100% - 40px) / 3); aspect-ratio: 9 / 16; }
+.vids .tile.p { flex: 0 0 calc((100% - 60px) / 4); aspect-ratio: 9 / 16; }
 .vids .tile.l { flex: 0 0 100%; max-width: 760px; aspect-ratio: 16 / 9; }
 .play { position: absolute; top: 14px; right: 14px; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: #0a0907; font-size: .9rem; padding-left: 3px; }
 
@@ -352,16 +352,17 @@ footer { border-top: 1px solid var(--line); padding-block: 36px 44px; color: var
       </div>
 
       <div class="stage" id="stage">
-        <video id="hero-video" muted loop playsinline preload="metadata" poster="assets/video/pods.jpg" aria-label="Animação 3D de produto" data-i18n-aria="aria_video">
-          <source src="assets/video/pods.mp4" type="video/mp4">
+        <video id="hero-video" muted loop playsinline preload="metadata" poster="assets/video/corona.jpg" aria-label="Animação 3D de produto" data-i18n-aria="aria_video">
+          <source src="assets/video/corona.mp4" type="video/mp4">
         </video>
         <div class="scrim" aria-hidden="true"></div>
-        <div class="hud tl mono" id="hero-label">Wireless Pods</div>
+        <div class="hud tl mono" id="hero-label">Corona Cero</div>
         <div class="hud tr mono" id="tc">TC 00:00:00:00</div>
         <div class="modes" role="group" aria-label="Escolher animação" data-i18n-aria="aria_modes">
-          <button type="button" data-i="0" aria-pressed="true">Pods</button>
-          <button type="button" data-i="1" aria-pressed="false" data-i18n="mode_clock">Despertador</button>
-          <button type="button" data-i="2" aria-pressed="false" data-i18n="mode_coffee">Café</button>
+          <button type="button" data-i="0" aria-pressed="true">Corona</button>
+          <button type="button" data-i="1" aria-pressed="false">Pods</button>
+          <button type="button" data-i="2" aria-pressed="false" data-i18n="mode_clock">Despertador</button>
+          <button type="button" data-i="3" aria-pressed="false" data-i18n="mode_coffee">Café</button>
         </div>
         <button class="expand mono" type="button" id="hero-open" data-i18n="expand">Ver com som</button>
       </div>
@@ -399,6 +400,7 @@ footer { border-top: 1px solid var(--line); padding-block: 36px 44px; color: var
         <p data-i18n="a_p">Movimento de câmera, materiais e luz em vídeos curtos para anúncios e redes sociais. Clique para assistir com som.</p>
       </div>
       <div class="vids">
+        <button type="button" class="tile p" data-lb="video" data-src="assets/video/corona.mp4" data-poster="assets/video/corona.jpg" data-title="Corona Cero"><video muted loop playsinline preload="none" poster="assets/video/corona.jpg" data-src="assets/video/corona.mp4"></video><span class="play" aria-hidden="true">▶</span><span class="cap"><h3>Corona Cero</h3><span class="mono" data-i18n="tag_anim">Animação 3D</span></span></button>
         <button type="button" class="tile p" data-lb="video" data-src="assets/video/pods.mp4" data-poster="assets/video/pods.jpg" data-title="Wireless Pods"><video muted loop playsinline preload="none" poster="assets/video/pods.jpg" data-src="assets/video/pods.mp4"></video><span class="play" aria-hidden="true">▶</span><span class="cap"><h3>Wireless Pods</h3><span class="mono" data-i18n="tag_anim">Animação 3D</span></span></button>
         <button type="button" class="tile p" data-lb="video" data-src="assets/video/despertador.mp4" data-poster="assets/video/despertador.jpg" data-title="Despertador retrô"><video muted loop playsinline preload="none" poster="assets/video/despertador.jpg" data-src="assets/video/despertador.mp4"></video><span class="play" aria-hidden="true">▶</span><span class="cap"><h3 data-i18n="p_clock">Despertador retrô</h3><span class="mono" data-i18n="tag_anim">Animação 3D</span></span></button>
         <button type="button" class="tile p" data-lb="video" data-src="assets/video/inuka.mp4" data-poster="assets/video/inuka.jpg" data-title="Shampoo INUKA Mohlolo"><video muted loop playsinline preload="none" poster="assets/video/inuka.jpg" data-src="assets/video/inuka.mp4"></video><span class="play" aria-hidden="true">▶</span><span class="cap"><h3>Shampoo INUKA Mohlolo</h3><span class="mono" data-i18n="tag_anim">Animação 3D</span></span></button>
@@ -565,6 +567,7 @@ footer { border-top: 1px solid var(--line); padding-block: 36px 44px; color: var
 
   /* Hero: showreel switcher with a real timecode */
   var clips = [
+    { src: 'assets/video/corona.mp4', poster: 'assets/video/corona.jpg', label: 'Corona Cero' },
     { src: 'assets/video/pods.mp4', poster: 'assets/video/pods.jpg', label: 'Wireless Pods', key: null },
     { src: 'assets/video/despertador.mp4', poster: 'assets/video/despertador.jpg', label: 'Despertador retrô', key: 'p_clock' },
     { src: 'assets/video/cafe.mp4', poster: 'assets/video/cafe.jpg', label: 'Xícara de café', key: 'p_cup' }
