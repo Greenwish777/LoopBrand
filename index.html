@@ -359,18 +359,19 @@ footer { border-top: 1px solid var(--line); padding-block: 36px 44px; color: var
       </div>
 
       <div class="stage" id="stage">
-        <video id="hero-video" muted loop playsinline preload="metadata" poster="assets/video/corona.jpg" aria-label="Animação 3D de produto" data-i18n-aria="aria_video">
-          <source src="assets/video/corona.mp4" type="video/mp4">
+        <video id="hero-video" muted loop playsinline preload="metadata" poster="assets/video/colosso.jpg" aria-label="Animação 3D de produto" data-i18n-aria="aria_video">
+          <source src="assets/video/colosso.mp4" type="video/mp4">
         </video>
         <div class="scrim" aria-hidden="true"></div>
-        <div class="hud tl mono" id="hero-label">Corona Cero</div>
+        <div class="hud tl mono" id="hero-label">Colosso Pulverização</div>
         <div class="hud tr mono" id="tc">TC 00:00:00:00</div>
         <div class="modes" role="group" aria-label="Escolher animação" data-i18n-aria="aria_modes">
-          <button type="button" data-i="0" aria-pressed="true">Corona</button>
-          <button type="button" data-i="1" aria-pressed="false">INUKA</button>
-          <button type="button" data-i="2" aria-pressed="false">Pods</button>
-          <button type="button" data-i="3" aria-pressed="false" data-i18n="mode_clock">Despertador</button>
-          <button type="button" data-i="4" aria-pressed="false" data-i18n="mode_coffee">Café</button>
+          <button type="button" data-i="0" aria-pressed="true">Colosso</button>
+          <button type="button" data-i="1" aria-pressed="false">Corona</button>
+          <button type="button" data-i="2" aria-pressed="false">INUKA</button>
+          <button type="button" data-i="3" aria-pressed="false">Pods</button>
+          <button type="button" data-i="4" aria-pressed="false" data-i18n="mode_clock">Despertador</button>
+          <button type="button" data-i="5" aria-pressed="false" data-i18n="mode_coffee">Café</button>
         </div>
         <button class="expand mono" type="button" id="hero-open" data-i18n="expand">Ver com som</button>
       </div>
@@ -408,6 +409,7 @@ footer { border-top: 1px solid var(--line); padding-block: 36px 44px; color: var
         <p data-i18n="a_p">Movimento de câmera, materiais e luz em vídeos curtos para anúncios e redes sociais. Clique para assistir com som.</p>
       </div>
       <div class="vids">
+        <button type="button" class="tile p" data-lb="video" data-src="assets/video/colosso.mp4" data-poster="assets/video/colosso.jpg" data-title="Colosso Pulverização"><video muted loop playsinline preload="none" poster="assets/video/colosso.jpg" data-src="assets/video/colosso.mp4"></video><span class="play" aria-hidden="true">▶</span><span class="cap"><h3>Colosso Pulverização</h3><span class="mono" data-i18n="tag_anim">Animação 3D</span></span></button>
         <button type="button" class="tile p" data-lb="video" data-src="assets/video/corona.mp4" data-poster="assets/video/corona.jpg" data-title="Corona Cero"><video muted loop playsinline preload="none" poster="assets/video/corona.jpg" data-src="assets/video/corona.mp4"></video><span class="play" aria-hidden="true">▶</span><span class="cap"><h3>Corona Cero</h3><span class="mono" data-i18n="tag_anim">Animação 3D</span></span></button>
         <button type="button" class="tile p" data-lb="video" data-src="assets/video/inuka.mp4" data-poster="assets/video/inuka.jpg" data-title="Shampoo INUKA Mohlolo"><video muted loop playsinline preload="none" poster="assets/video/inuka.jpg" data-src="assets/video/inuka.mp4"></video><span class="play" aria-hidden="true">▶</span><span class="cap"><h3>Shampoo INUKA Mohlolo</h3><span class="mono" data-i18n="tag_anim">Animação 3D</span></span></button>
         <button type="button" class="tile p" data-lb="video" data-src="assets/video/pods.mp4" data-poster="assets/video/pods.jpg" data-title="Wireless Pods"><video muted loop playsinline preload="none" poster="assets/video/pods.jpg" data-src="assets/video/pods.mp4"></video><span class="play" aria-hidden="true">▶</span><span class="cap"><h3>Wireless Pods</h3><span class="mono" data-i18n="tag_anim">Animação 3D</span></span></button>
@@ -591,6 +593,7 @@ footer { border-top: 1px solid var(--line); padding-block: 36px 44px; color: var
 
   /* Hero: showreel switcher with a real timecode */
   var clips = [
+    { src: 'assets/video/colosso.mp4', poster: 'assets/video/colosso.jpg', label: 'Colosso Pulverização' },
     { src: 'assets/video/corona.mp4', poster: 'assets/video/corona.jpg', label: 'Corona Cero' },
     { src: 'assets/video/inuka.mp4', poster: 'assets/video/inuka.jpg', label: 'INUKA Mohlolo' },
     { src: 'assets/video/pods.mp4', poster: 'assets/video/pods.jpg', label: 'Wireless Pods', key: null },
